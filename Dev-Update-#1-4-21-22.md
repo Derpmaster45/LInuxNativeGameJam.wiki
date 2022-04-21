@@ -8,3 +8,5 @@ Another issue I am having is using cin, with cin only 1 string of characters is 
 I enter Pick it up (it refers to bottle)
 What console reads:
 it up
+
+The solution, may not be the best but I am using switches that are controlled by number inputs.
